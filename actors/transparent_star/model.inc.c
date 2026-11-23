@@ -322,8 +322,8 @@ Gfx transparent_star_000_displaylist_mesh_layer_5_tri_1[] = {
 
 
 Gfx mat_transparent_star_f3dlite_material_008[] = {
-	gsSPLightColor(LIGHT_1, 0x330B0BFF),
-	gsSPLightColor(LIGHT_2, 0x140202FF),
+	gsSPLightColor(LIGHT_1, 0xFFC020FF),
+	gsSPLightColor(LIGHT_2, 0x5A3C00FF),
 	gsDPPipeSync(),
 	gsDPSetCombineLERP(0, 0, 0, SHADE, 0, 0, 0, ENVIRONMENT, 0, 0, 0, SHADE, 0, 0, 0, ENVIRONMENT),
 	gsDPSetAlphaDither(G_AD_NOISE),
@@ -344,7 +344,7 @@ Gfx mat_transparent_star_f3dlite_material_009[] = {
 	gsDPSetCombineLERP(TEXEL0, 0, PRIMITIVE, 0, TEXEL0, 0, PRIMITIVE, 0, TEXEL0, 0, PRIMITIVE, 0, TEXEL0, 0, PRIMITIVE, 0),
 	gsDPSetAlphaDither(G_AD_NOISE),
 	gsSPTexture(65535, 65535, 0, 0, 1),
-	gsDPSetPrimColor(0, 0, 51, 11, 11, 120),
+	gsDPSetPrimColor(0, 0, 255, 192, 32, 120),
 	gsDPSetTextureImage(G_IM_FMT_RGBA, G_IM_SIZ_16b_LOAD_BLOCK, 1, transparent_star_transparent_star_circle_rgba16_rgba16),
 	gsDPSetTile(G_IM_FMT_RGBA, G_IM_SIZ_16b_LOAD_BLOCK, 0, 0, 7, 0, G_TX_WRAP | G_TX_NOMIRROR, 0, 0, G_TX_WRAP | G_TX_NOMIRROR, 0, 0),
 	gsDPLoadBlock(7, 0, 0, 1023, 256),

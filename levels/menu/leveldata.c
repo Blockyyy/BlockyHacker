@@ -1734,12 +1734,12 @@ ALIGNED8 static const Texture texture_menu_course_lower[] = {
 
 // 0x0700D1A8 - 0x0700E1A8
 ALIGNED8 static const Texture texture_menu_course_upper[] = {
-#include "levels/menu/main_menu_seg7.0D1A8.rgba16.inc.c"
+#include "levels/menu/blackCoursetop.rgba16.inc.c"
 };
 
 // 0x0700E1A8 - 0x0700F1A8
 ALIGNED8 static const Texture texture_menu_course_lower[] = {
-#include "levels/menu/main_menu_seg7.0E1A8.rgba16.inc.c"
+#include "levels/menu/blackCourseBottom.rgba16.inc.c"
 };
 #endif
 
