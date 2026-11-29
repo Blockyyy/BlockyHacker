@@ -2414,7 +2414,7 @@ void play_course_clear(s32 isKey) {
     if (isKey) {
         seq_player_play_sequence(SEQ_PLAYER_ENV, SEQ_EVENT_CUTSCENE_COLLECT_KEY, 0);
     } else {
-        seq_player_play_sequence(SEQ_PLAYER_ENV, SEQ_EVENT_CUTSCENE_COLLECT_STAR, 0);
+        seq_player_play_sequence(SEQ_PLAYER_ENV, SEQ_CUTSCENE_STAR_FIASCO, 0);
     }
     sBackgroundMusicMaxTargetVolume = TARGET_VOLUME_IS_PRESENT_FLAG | 0;
 #if defined(VERSION_EU) || defined(VERSION_SH)
@@ -2443,7 +2443,7 @@ void play_peachs_jingle(void) {
  * Called from threads: thread5_game_loop
  */
 void play_puzzle_jingle(void) {
-    seq_player_play_sequence(SEQ_PLAYER_ENV, SEQ_EVENT_SOLVE_PUZZLE, 0);
+    seq_player_play_sequence(SEQ_PLAYER_ENV, SEQ_EVENT_DESTROY_PUZZLE, 0);
     sBackgroundMusicMaxTargetVolume = TARGET_VOLUME_IS_PRESENT_FLAG | 20;
 #if defined(VERSION_EU) || defined(VERSION_SH)
     D_EU_80300558 = 2;

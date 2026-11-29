@@ -7,7 +7,7 @@
 #define SEQ_VARIATION 0x80
 #define SEQUENCE_NONE 0xFF
 
-#define SEQ_MENU_GAME_OVER (SEQ_MENU_TITLE_SCREEN | SEQ_VARIATION)
+#define SEQ_MENU_GAME_OVER 0//(SEQ_MENU_TITLE_SCREEN | SEQ_VARIATION)
 
 enum SeqId {
     SEQ_SOUND_PLAYER,                 // 0x00
@@ -49,6 +49,11 @@ enum SeqId {
     SEQ_LEVEL_FILE_NEGLECT,           // 0x24
     SEQ_LEVEL_SCRAPER,                // 0x25
     SEQ_LEVEL_DDD,                    // 0x26
+    SEQ_LEVEL_BBMF,                   // 0x27
+    SEQ_CUTSCENE_STAR_FIASCO,         // 0x28
+    SEQ_MENU_TITLE_SCREAM,            // 0x29
+    SEQ_MENU_STAR_NEGLECT,            // 0x2A
+    SEQ_EVENT_DESTROY_PUZZLE,         // 0x2B
     SEQ_COUNT
 };
 

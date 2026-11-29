@@ -38,5 +38,10 @@
     "23_fellcastle": ["0C_extended_bank"],
     "24_fileneglect": ["0C_extended_bank"],
     "25_scraper": ["0C_extended_bank"],
-    "26_ddd": ["0C_extended_bank"]
+    "26_ddd": ["0C_extended_bank"],
+    "27_bbmf": ["0C_extended_bank"],
+    "28_star_fiasco": ["0C_extended_bank"],
+    "29_title_scream": ["0C_extended_bank"],
+    "2A_act_neglect": ["0C_extended_bank"],
+    "2B_puzzle_destroyed": ["0C_extended_bank"]
 }

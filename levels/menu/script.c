@@ -88,7 +88,7 @@ const LevelScript level_main_menu_entry_act_select[] = {
 #endif
     TRANSITION(/*transType*/ WARP_TRANSITION_FADE_FROM_COLOR, /*time*/ 16, /*color*/ 0xFF, 0xFF, 0xFF),
     SLEEP(/*frames*/ 16),
-    SET_MENU_MUSIC(/*seq*/ 0x000D),
+    SET_MENU_MUSIC(/*seq*/ SEQ_MENU_STAR_NEGLECT),
 #ifndef NO_SEGMENTED_MEMORY
     CALL(     /*arg*/ 0, /*func*/ lvl_init_act_selector_values_and_stars),
 #endif
