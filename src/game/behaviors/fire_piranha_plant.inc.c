@@ -1,4 +1,5 @@
 // fire_piranha_plant.inc.c
+#include "actors/piranha_plant/anims/table_enum.h" //thx takachi
 
 struct ObjectHitbox sFirePiranhaPlantHitbox = {
     /* interactType:      */ INTERACT_BOUNCE_TOP,
@@ -89,14 +90,14 @@ static void fire_piranha_plant_act_hide(void) {
 }
 
 static void fire_piranha_plant_act_grow(void) {
-    cur_obj_init_anim_extend(FIRE_PIRANHA_PLANT_ANIM_GROW);
+    cur_obj_init_anim_extend(PIRANHA_PLANT_ANIM_GROW);
 
     if (approach_f32_ptr(&o->oFirePiranhaPlantScale, o->oFirePiranhaPlantNeutralScale,
                          0.04f * o->oFirePiranhaPlantNeutralScale)) {
         if (o->oTimer > 80) {
             cur_obj_play_sound_2(SOUND_OBJ_PIRANHA_PLANT_SHRINK);
             o->oAction = FIRE_PIRANHA_PLANT_ACT_HIDE;
-            cur_obj_init_animation_with_sound(FIRE_PIRANHA_PLANT_ANIM_SHRINK);
+            cur_obj_init_animation_with_sound(PIRANHA_PLANT_ANIM_STOP_BITING);
         } else if (o->oTimer < 50) {
             cur_obj_rotate_yaw_toward(o->oAngleToMario, 0x400);
         } else if (obj_is_rendering_enabled() && cur_obj_check_anim_frame(56)) {
@@ -131,7 +132,7 @@ void bhv_fire_piranha_plant_update(void) {
                 sNumActiveFirePiranhaPlants--;
             }
         } else {
-            cur_obj_init_animation_with_sound(FIRE_PIRANHA_PLANT_ANIM_ATTACKED);
+            cur_obj_init_animation_with_sound(PIRANHA_PLANT_ANIM_ATTACKED);
         }
 
         o->oAction = FIRE_PIRANHA_PLANT_ACT_HIDE;

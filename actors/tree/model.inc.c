@@ -4,12 +4,12 @@
 
 // 0x0302DE28
 ALIGNED8 static const Texture tree_seg3_texture_bubbly_left_side[] = {
-#include "actors/tree/tree_left_side.rgba16.inc.c"
+#include "actors/tree/felltree_left_side.rgba16.inc.c"
 };
 
 // 0x0302EE28
 ALIGNED8 static const Texture tree_seg3_texture_bubbly_right_side[] = {
-#include "actors/tree/tree_right_side.rgba16.inc.c"
+#include "actors/tree/felltree_right_side.rgba16.inc.c"
 };
 
 // 0x0302FE28

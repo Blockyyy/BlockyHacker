@@ -1,3 +1,4 @@
+#include "actors/piranha_plant/anims/table_enum.h" //thx takachi
 
 /**
  * Behavior for bhvPiranhaPlant.
@@ -13,6 +14,7 @@
 void piranha_plant_act_idle(void) {
     cur_obj_become_intangible();
     cur_obj_init_animation_with_sound(PIRANHA_PLANT_ANIM_SLEEPING);
+    //o->oAnimState = 1;
 
     /**
      * This call is necessary because a Piranha Plant may enter this state

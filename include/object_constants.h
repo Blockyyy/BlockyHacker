@@ -1805,15 +1805,15 @@ enum animIDsSwoop {
     #define PIRANHA_PLANT_ACT_WAIT_TO_RESPAWN               0x7
     #define PIRANHA_PLANT_ACT_RESPAWN                       0x8
     /* Animations */
-    #define PIRANHA_PLANT_ANIM_BITE                         0x0
-    #define PIRANHA_PLANT_ANIM_UNUSED_1                     0x1
+/*     #define PIRANHA_PLANT_ANIM_BITE                         0x0
+    #define PIRANHA_PLANT_ANIM_SLEEPING_UNUSED              0x1
     #define PIRANHA_PLANT_ANIM_FALLING_OVER                 0x2
-    #define PIRANHA_PLANT_ANIM_UNUSED_3                     0x3
-    #define PIRANHA_PLANT_ANIM_UNUSED_4                     0x4
-    #define PIRANHA_PLANT_ANIM_UNUSED_5                     0x5
+    #define PIRANHA_PLANT_ANIM_BITE_UNUSED                  0x3
+    #define PIRANHA_PLANT_ANIM_GROW                         0x4
+    #define PIRANHA_PLANT_ANIM_ATTACKED                     0x5
     #define PIRANHA_PLANT_ANIM_STOP_BITING                  0x6
-    #define PIRANHA_PLANT_ANIM_UNUSED_7                     0x7
-    #define PIRANHA_PLANT_ANIM_SLEEPING                     0x8
+    #define PIRANHA_PLANT_ANIM_SLEEPING_UNUSED2             0x7
+    #define PIRANHA_PLANT_ANIM_SLEEPING                     0x8 */
 
 /* Piranha Plant Bubble */
     /* oAction */
@@ -2182,13 +2182,13 @@ enum oActionsFirePiranhaPlant {
     FIRE_PIRANHA_PLANT_ACT_HIDE,
     FIRE_PIRANHA_PLANT_ACT_GROW,
 };
-enum animIDsFirePiranhaPlant {
+/*enum animIDsFirePiranhaPlant {
     FIRE_PIRANHA_PLANT_ANIM_SHRINK,
     FIRE_PIRANHA_PLANT_ANIM_UNUSED_1,
     FIRE_PIRANHA_PLANT_ANIM_ATTACKED,
     FIRE_PIRANHA_PLANT_ANIM_UNUSED_3,
     FIRE_PIRANHA_PLANT_ANIM_GROW,
-};
+};*/
 
 /* Fire Spitter */
     /* oAction */

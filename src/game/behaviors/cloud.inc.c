@@ -23,7 +23,11 @@ static void cloud_act_spawn_parts(void) {
 
     // Spawn the pieces of the cloud itself
     for (i = 0; i < 5; i++) {
-        cloudPart = spawn_object_relative(i, 0, 0, 0, o, MODEL_MIST, bhvCloudPart);
+        if (o->oBehParams2ndByte != CLOUD_BP_FWOOSH) {
+            cloudPart = spawn_object_relative(i, 0, 0, 0, o, MODEL_WHITE_PUFF, bhvCloudPart);
+        } else {
+            cloudPart = spawn_object_relative(i, 0, 0, 0, o, MODEL_MIST, bhvCloudPart);
+        }
 
         if (cloudPart != NULL) {
             obj_set_billboard(cloudPart);

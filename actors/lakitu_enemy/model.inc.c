@@ -14,7 +14,7 @@ UNUSED ALIGNED8 static const Texture lakitu_enemy_seg5_texture_0500ECE0[] = {
 
 // 0x0500F4E0
 ALIGNED8 static const Texture lakitu_enemy_seg5_texture_0500F4E0[] = {
-#include "actors/lakitu_enemy/lakitu_enemy_eyes_open.rgba16.inc.c"
+#include "actors/lakitu_enemy/felllakitu_enemy_eyes_open.rgba16.inc.c"
 };
 
 // 0x050104E0
@@ -24,12 +24,12 @@ ALIGNED8 static const Texture lakitu_enemy_seg5_texture_050104E0[] = {
 
 // 0x050114E0
 ALIGNED8 static const Texture lakitu_enemy_seg5_texture_050114E0[] = {
-#include "actors/lakitu_enemy/lakitu_enemy_shell.rgba16.inc.c"
+#include "actors/lakitu_enemy/felllakitu_shell.rgba16.inc.c"
 };
 
 // 0x05011CE0
 ALIGNED8 static const Texture lakitu_enemy_seg5_texture_05011CE0[] = {
-#include "actors/lakitu_enemy/lakitu_enemy_frown.rgba16.inc.c"
+#include "actors/lakitu_enemy/felllakitu_enemy_frown.rgba16.inc.c"
 };
 
 // 0x050124E0
