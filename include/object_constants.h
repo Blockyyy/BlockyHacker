@@ -2617,11 +2617,11 @@ enum animIDsFirePiranhaPlant {
 
 /* Thwomp & Grindel */
     /* oAction */
-    #define GRINDEL_THWOMP_ACT_RISING                       0x0
-    #define GRINDEL_THWOMP_ACT_FLOATING                     0x1
-    #define GRINDEL_THWOMP_ACT_FALLING                      0x2
-    #define GRINDEL_THWOMP_ACT_LAND                         0x3
-    #define GRINDEL_THWOMP_ACT_ON_GROUND                    0x4
+    #define GRINDEL_THWOMP_ACT_ON_GROUND                    0x0
+    #define GRINDEL_THWOMP_ACT_INHALE                       0x1
+    #define GRINDEL_THWOMP_ACT_SNEEZE                       0x2
+    #define GRINDEL_THWOMP_ACT_RISING                       0x3
+    #define GRINDEL_THWOMP_ACT_LAND                         0x4
 
 /* Whomp */
     /* oBehParams2ndByte */

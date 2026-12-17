@@ -7,6 +7,14 @@ ALIGNED8 static const Texture thwomp_seg5_texture_05009900[] = {
 #include "actors/thwomp/fellthwomp_face.rgba16.inc.c"
 };
 
+ALIGNED8 static const Texture thwomp_seg5_texture_before_sneeze[] = {
+#include "actors/thwomp/fellthwomp_before_sneeze.rgba16.inc.c"
+};
+
+ALIGNED8 static const Texture thwomp_seg5_texture_after_sneeze[] = {
+#include "actors/thwomp/fellthwomp_after_sneeze.rgba16.inc.c"
+};
+
 // 0x0500A900
 ALIGNED8 static const Texture thwomp_seg5_texture_0500A900[] = {
 #include "actors/thwomp/thwomp_surface.rgba16.inc.c"
@@ -144,11 +152,7 @@ const Gfx thwomp_seg5_dl_0500B570[] = {
     gsSPEndDisplayList(),
 };
 
-// 0x0500B718 - 0x0500B750
-const Gfx thwomp_seg5_dl_0500B718[] = {
-    gsDPSetTextureImage(G_IM_FMT_RGBA, G_IM_SIZ_16b, 1, thwomp_seg5_texture_05009900),
-    gsDPLoadSync(),
-    gsDPLoadBlock(G_TX_LOADTILE, 0, 0, 32 * 64 - 1, CALC_DXT(32, G_IM_SIZ_16b_BYTES)),
+const Gfx thwomp_seg5_dl_face_quad[] = {
     gsSPVertex(thwomp_seg5_vertex_0500B530, 4, 0),
     gsSP2Triangles( 0,  1,  2, 0x0,  0,  2,  3, 0x0),
     gsSPEndDisplayList(),
@@ -164,12 +168,50 @@ const Gfx thwomp_seg5_dl_0500B750[] = {
     gsDPSetTile(G_IM_FMT_RGBA, G_IM_SIZ_16b, 8, 0, G_TX_RENDERTILE, 0, G_TX_WRAP | G_TX_NOMIRROR, 5, G_TX_NOLOD, G_TX_WRAP | G_TX_NOMIRROR, 5, G_TX_NOLOD),
     gsDPSetTileSize(0, 0, 0, (32 - 1) << G_TEXTURE_IMAGE_FRAC, (32 - 1) << G_TEXTURE_IMAGE_FRAC),
     gsSPDisplayList(thwomp_seg5_dl_0500B570),
-    gsDPTileSync(),
-    gsDPSetTile(G_IM_FMT_RGBA, G_IM_SIZ_16b, 8, 0, G_TX_RENDERTILE, 0, G_TX_CLAMP, 6, G_TX_NOLOD, G_TX_CLAMP, 5, G_TX_NOLOD),
-    gsDPSetTileSize(0, 0, 0, (32 - 1) << G_TEXTURE_IMAGE_FRAC, (64 - 1) << G_TEXTURE_IMAGE_FRAC),
-    gsSPDisplayList(thwomp_seg5_dl_0500B718),
     gsSPTexture(0xFFFF, 0xFFFF, 0, G_TX_RENDERTILE, G_OFF),
     gsDPPipeSync(),
     gsDPSetCombineMode(G_CC_SHADE, G_CC_SHADE),
     gsSPEndDisplayList(),
+};
+
+// Loads a 32x64 face texture (set with gsDPSetTextureImage first) and draws the face quad
+const Gfx thwomp_seg5_dl_face_draw[] = {
+    gsDPLoadSync(),
+    gsDPLoadBlock(G_TX_LOADTILE, 0, 0, 32 * 64 - 1, CALC_DXT(32, G_IM_SIZ_16b_BYTES)),
+    gsDPTileSync(),
+    gsDPSetTile(G_IM_FMT_RGBA, G_IM_SIZ_16b, 8, 0, G_TX_RENDERTILE, 0, G_TX_CLAMP, 6, G_TX_NOLOD, G_TX_CLAMP, 5, G_TX_NOLOD),
+    gsDPSetTileSize(0, 0, 0, (32 - 1) << G_TEXTURE_IMAGE_FRAC, (64 - 1) << G_TEXTURE_IMAGE_FRAC),
+    gsSPDisplayList(thwomp_seg5_dl_face_quad),
+    gsSPTexture(0xFFFF, 0xFFFF, 0, G_TX_RENDERTILE, G_OFF),
+    gsDPPipeSync(),
+    gsDPSetCombineMode(G_CC_SHADE, G_CC_SHADE),
+    gsSPEndDisplayList(),
+};
+
+const Gfx thwomp_seg5_dl_face_base[] = {
+    gsDPPipeSync(),
+    gsDPSetCombineMode(G_CC_MODULATERGB, G_CC_MODULATERGB),
+    gsSPLightColor(LIGHT_1, 0xffffffff),
+    gsSPLightColor(LIGHT_2, 0x4c4c4cff),
+    gsDPSetTile(G_IM_FMT_RGBA, G_IM_SIZ_16b, 0, 0, G_TX_LOADTILE, 0, G_TX_WRAP | G_TX_NOMIRROR, G_TX_NOMASK, G_TX_NOLOD, G_TX_WRAP | G_TX_NOMIRROR, G_TX_NOMASK, G_TX_NOLOD),
+    gsSPTexture(0xFFFF, 0xFFFF, 0, G_TX_RENDERTILE, G_ON),
+    gsSPEndDisplayList(),
+};
+
+const Gfx thwomp_seg5_dl_face_normal[] = {
+    gsSPDisplayList(thwomp_seg5_dl_face_base),
+    gsDPSetTextureImage(G_IM_FMT_RGBA, G_IM_SIZ_16b, 1, thwomp_seg5_texture_05009900),
+    gsSPBranchList(thwomp_seg5_dl_face_draw),
+};
+
+const Gfx thwomp_seg5_dl_face_before_sneeze[] = {
+    gsSPDisplayList(thwomp_seg5_dl_face_base),
+    gsDPSetTextureImage(G_IM_FMT_RGBA, G_IM_SIZ_16b, 1, thwomp_seg5_texture_before_sneeze),
+    gsSPBranchList(thwomp_seg5_dl_face_draw),
+};
+
+const Gfx thwomp_seg5_dl_face_after_sneeze[] = {
+    gsSPDisplayList(thwomp_seg5_dl_face_base),
+    gsDPSetTextureImage(G_IM_FMT_RGBA, G_IM_SIZ_16b, 1, thwomp_seg5_texture_after_sneeze),
+    gsSPBranchList(thwomp_seg5_dl_face_draw),
 };

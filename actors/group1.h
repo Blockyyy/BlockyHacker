@@ -70,6 +70,10 @@ extern const GeoLayout thwomp_geo[];
 extern const Gfx thwomp_seg5_dl_0500B570[];
 extern const Gfx thwomp_seg5_dl_0500B718[];
 extern const Gfx thwomp_seg5_dl_0500B750[];
+extern const Gfx thwomp_seg5_dl_face_quad[];
+extern const Gfx thwomp_seg5_dl_face_normal[];
+extern const Gfx thwomp_seg5_dl_face_before_sneeze[];
+extern const Gfx thwomp_seg5_dl_face_after_sneeze[];
 extern const Collision thwomp_seg5_collision_0500B7D0[];
 extern const Collision thwomp_seg5_collision_0500B92C[];
 
