@@ -15,6 +15,7 @@
 
 #include "src/game/texscroll/castle_inside_texscroll.inc.c"
 #include "src/game/texscroll/sa_texscroll.inc.c"
+#include "src/game/texscroll/castle_grounds_texscroll.inc.c"
 void scroll_textures() {
 	if(SCROLL_CONDITION(sSegmentROMTable[0x7] == (uintptr_t)_castle_inside_segment_7SegmentRomStart)) {
 		scroll_textures_castle_inside();
@@ -22,6 +23,10 @@ void scroll_textures() {
 
 	if(SCROLL_CONDITION(sSegmentROMTable[0x7] == (uintptr_t)_sa_segment_7SegmentRomStart)) {
 		scroll_textures_sa();
+	}
+
+	if(SCROLL_CONDITION(sSegmentROMTable[0x7] == (uintptr_t)_castle_grounds_segment_7SegmentRomStart)) {
+		scroll_textures_castle_grounds();
 	}
 
 }
