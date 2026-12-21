@@ -1,9 +1,9 @@
 Vtx fellflag_003_offset_mesh_layer_1_vtx_0[5] = {
-	{{ {0, 0, 0}, 0, {0, 0}, {0, 127, 0, 0} }},
-	{{ {0, 0, 480}, 0, {0, 0}, {0, 127, 0, 255} }},
-	{{ {460, 0, 360}, 0, {0, 0}, {0, 127, 0, 255} }},
-	{{ {460, 0, -359}, 0, {0, 0}, {0, 127, 0, 0} }},
-	{{ {0, 0, -479}, 0, {0, 0}, {0, 127, 0, 0} }},
+	{{{0, 0, 0}, 0, {0, 0}, {0x00, 0x7F, 0x00, 0x00}}},
+	{{{0, 0, 480}, 0, {0, 0}, {0x00, 0x7F, 0x00, 0xFF}}},
+	{{{460, 0, 360}, 0, {0, 0}, {0x00, 0x7F, 0x00, 0xFF}}},
+	{{{460, 0, -359}, 0, {0, 0}, {0x00, 0x7F, 0x00, 0x00}}},
+	{{{0, 0, -479}, 0, {0, 0}, {0x00, 0x7F, 0x00, 0x00}}},
 };
 
 Gfx fellflag_003_offset_mesh_layer_1_tri_0[] = {
@@ -13,9 +13,9 @@ Gfx fellflag_003_offset_mesh_layer_1_tri_0[] = {
 };
 
 Vtx fellflag_003_offset_mesh_layer_1_vtx_1[3] = {
-	{{ {460, 0, 360}, 0, {0, 0}, {0, 127, 0, 0} }},
-	{{ {460, 0, -359}, 0, {0, 0}, {0, 127, 0, 0} }},
-	{{ {0, 0, 0}, 0, {0, 0}, {0, 127, 0, 0} }},
+	{{{460, 0, 360}, 0, {0, 0}, {0x00, 0x7F, 0x00, 0x00}}},
+	{{{460, 0, -359}, 0, {0, 0}, {0x00, 0x7F, 0x00, 0x00}}},
+	{{{0, 0, 0}, 0, {0, 0}, {0x00, 0x7F, 0x00, 0x00}}},
 };
 
 Gfx fellflag_003_offset_mesh_layer_1_tri_1[] = {
@@ -25,10 +25,10 @@ Gfx fellflag_003_offset_mesh_layer_1_tri_1[] = {
 };
 
 Vtx fellflag_004_offset_mesh_layer_1_vtx_0[4] = {
-	{{ {0, 0, 360}, 0, {0, 0}, {0, 127, 0, 0} }},
-	{{ {460, 0, 240}, 0, {0, 0}, {0, 127, 0, 0} }},
-	{{ {460, 0, -239}, 0, {0, 0}, {0, 127, 0, 0} }},
-	{{ {0, 0, -359}, 0, {0, 0}, {0, 127, 0, 255} }},
+	{{{0, 0, 360}, 0, {0, 0}, {0x00, 0x7F, 0x00, 0x00}}},
+	{{{460, 0, 240}, 0, {0, 0}, {0x00, 0x7F, 0x00, 0x00}}},
+	{{{460, 0, -239}, 0, {0, 0}, {0x00, 0x7F, 0x00, 0x00}}},
+	{{{0, 0, -359}, 0, {0, 0}, {0x00, 0x7F, 0x00, 0xFF}}},
 };
 
 Gfx fellflag_004_offset_mesh_layer_1_tri_0[] = {
@@ -38,10 +38,10 @@ Gfx fellflag_004_offset_mesh_layer_1_tri_0[] = {
 };
 
 Vtx fellflag_005_offset_mesh_layer_1_vtx_0[4] = {
-	{{ {0, 0, 240}, 0, {0, 0}, {0, 127, 0, 0} }},
-	{{ {345, 0, 150}, 0, {0, 0}, {0, 127, 0, 0} }},
-	{{ {345, 0, -149}, 0, {0, 0}, {0, 127, 0, 0} }},
-	{{ {0, 0, -239}, 0, {0, 0}, {0, 127, 0, 255} }},
+	{{{0, 0, 240}, 0, {0, 0}, {0x00, 0x7F, 0x00, 0x00}}},
+	{{{345, 0, 150}, 0, {0, 0}, {0x00, 0x7F, 0x00, 0x00}}},
+	{{{345, 0, -149}, 0, {0, 0}, {0x00, 0x7F, 0x00, 0x00}}},
+	{{{0, 0, -239}, 0, {0, 0}, {0x00, 0x7F, 0x00, 0xFF}}},
 };
 
 Gfx fellflag_005_offset_mesh_layer_1_tri_0[] = {
@@ -51,10 +51,10 @@ Gfx fellflag_005_offset_mesh_layer_1_tri_0[] = {
 };
 
 Vtx fellflag_006_offset_mesh_layer_1_vtx_0[4] = {
-	{{ {0, 0, 150}, 0, {0, 0}, {0, 127, 0, 0} }},
-	{{ {287, 0, 75}, 0, {0, 0}, {0, 127, 0, 0} }},
-	{{ {287, 0, -74}, 0, {0, 0}, {0, 127, 0, 0} }},
-	{{ {0, 0, -149}, 0, {0, 0}, {0, 127, 0, 255} }},
+	{{{0, 0, 150}, 0, {0, 0}, {0x00, 0x7F, 0x00, 0x00}}},
+	{{{287, 0, 75}, 0, {0, 0}, {0x00, 0x7F, 0x00, 0x00}}},
+	{{{287, 0, -74}, 0, {0, 0}, {0x00, 0x7F, 0x00, 0x00}}},
+	{{{0, 0, -149}, 0, {0, 0}, {0x00, 0x7F, 0x00, 0xFF}}},
 };
 
 Gfx fellflag_006_offset_mesh_layer_1_tri_0[] = {
@@ -64,9 +64,9 @@ Gfx fellflag_006_offset_mesh_layer_1_tri_0[] = {
 };
 
 Vtx fellflag_007_offset_mesh_layer_1_vtx_0[3] = {
-	{{ {0, 0, 75}, 0, {0, 0}, {0, 127, 0, 0} }},
-	{{ {287, 0, 0}, 0, {0, 0}, {0, 127, 0, 0} }},
-	{{ {0, 0, -74}, 0, {0, 0}, {0, 127, 0, 0} }},
+	{{{0, 0, 75}, 0, {0, 0}, {0x00, 0x7F, 0x00, 0x00}}},
+	{{{287, 0, 0}, 0, {0, 0}, {0x00, 0x7F, 0x00, 0x00}}},
+	{{{0, 0, -74}, 0, {0, 0}, {0x00, 0x7F, 0x00, 0x00}}},
 };
 
 Gfx fellflag_007_offset_mesh_layer_1_tri_0[] = {
@@ -77,6 +77,7 @@ Gfx fellflag_007_offset_mesh_layer_1_tri_0[] = {
 
 
 Gfx mat_fellflag_f3dlite_material_025[] = {
+	gsSPClearGeometryMode(G_CULL_BACK),
 	gsSPLightColor(LIGHT_1, 0xFFFFFFFF),
 	gsSPLightColor(LIGHT_2, 0x7F7F7FFF),
 	gsDPPipeSync(),
@@ -87,12 +88,14 @@ Gfx mat_fellflag_f3dlite_material_025[] = {
 };
 
 Gfx mat_revert_fellflag_f3dlite_material_025[] = {
+	gsSPSetGeometryMode(G_CULL_BACK),
 	gsDPPipeSync(),
 	gsDPSetAlphaDither(G_AD_DISABLE),
 	gsSPEndDisplayList(),
 };
 
 Gfx mat_fellflag_f3dlite_material_026[] = {
+	gsSPClearGeometryMode(G_CULL_BACK),
 	gsSPLightColor(LIGHT_1, 0x0D0D0DFF),
 	gsSPLightColor(LIGHT_2, 0x000000FF),
 	gsDPPipeSync(),
@@ -103,6 +106,7 @@ Gfx mat_fellflag_f3dlite_material_026[] = {
 };
 
 Gfx mat_revert_fellflag_f3dlite_material_026[] = {
+	gsSPSetGeometryMode(G_CULL_BACK),
 	gsDPPipeSync(),
 	gsDPSetAlphaDither(G_AD_DISABLE),
 	gsSPEndDisplayList(),
