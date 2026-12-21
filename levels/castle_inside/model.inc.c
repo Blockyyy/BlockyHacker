@@ -17123,7 +17123,7 @@ Gfx castle_inside_dl_mainroom_001_mesh_layer_1_tri_2[] = {
 	gsSPEndDisplayList(),
 };
 
-Vtx castle_inside_dl_mainroom_001_mesh_layer_1_vtx_3[90] = {
+Vtx castle_inside_dl_mainroom_001_mesh_layer_1_vtx_3[101] = {
 	{{ {1031, 0, 1209}, 0, {4604, 3102}, {255, 151, 156, 255} }},
 	{{ {1543, 0, 1209}, 0, {6659, 3102}, {255, 151, 156, 255} }},
 	{{ {1543, 0, 286}, 0, {6659, -877}, {255, 156, 159, 255} }},
@@ -17200,6 +17200,15 @@ Vtx castle_inside_dl_mainroom_001_mesh_layer_1_vtx_3[90] = {
 	{{ {161, -486, 1689}, 0, {1112, 5173}, {229, 162, 162, 255} }},
 	{{ {-147, -486, 1741}, 0, {-124, 5395}, {230, 164, 164, 255} }},
 	{{ {161, -486, 1741}, 0, {1112, 5395}, {229, 162, 162, 255} }},
+	{{ {-147, -486, 2168}, 0, {-124, 7237}, {0, 0, 0, 255} }},
+	{{ {-447, -486, 1741}, 0, {-1327, 5395}, {230, 164, 164, 255} }},
+	{{ {-147, -486, 2168}, 0, {-124, 7237}, {0, 0, 0, 255} }},
+	{{ {-447, -486, 1741}, 0, {-1327, 5395}, {230, 164, 164, 255} }},
+	{{ {-447, -486, 2168}, 0, {-1327, 7237}, {0, 0, 0, 255} }},
+	{{ {161, -486, 1741}, 0, {1112, 5395}, {229, 162, 162, 255} }},
+	{{ {161, -486, 2168}, 0, {1112, 7237}, {0, 0, 0, 255} }},
+	{{ {461, -486, 2168}, 0, {2315, 7237}, {0, 0, 0, 255} }},
+	{{ {461, -486, 1741}, 0, {2315, 5395}, {229, 162, 162, 255} }},
 	{{ {263, 614, -3296}, 0, {-5140, -2076}, {255, 255, 255, 255} }},
 	{{ {-147, 614, -3296}, 0, {-5140, 0}, {255, 255, 255, 255} }},
 	{{ {-177, 602, -3224}, 0, {-4778, 118}, {255, 255, 255, 255} }},
@@ -17208,6 +17217,8 @@ Vtx castle_inside_dl_mainroom_001_mesh_layer_1_vtx_3[90] = {
 	{{ {-249, 597, -3194}, 0, {-4628, 480}, {255, 255, 255, 255} }},
 	{{ {-147, 512, -2016}, 0, {1246, 0}, {255, 255, 255, 255} }},
 	{{ {161, 512, -2016}, 0, {1246, -1564}, {255, 255, 255, 255} }},
+	{{ {161, 512, -2067}, 0, {990, -1564}, {255, 255, 255, 255} }},
+	{{ {-147, 512, -2016}, 0, {1246, 0}, {255, 255, 255, 255} }},
 	{{ {161, 512, -2067}, 0, {990, -1564}, {255, 255, 255, 255} }},
 	{{ {-147, 512, -2067}, 0, {990, 0}, {255, 255, 255, 255} }},
 	{{ {-735, 512, -1193}, 0, {-6658, -3730}, {205, 171, 174, 255} }},
@@ -17269,7 +17280,7 @@ Gfx castle_inside_dl_mainroom_001_mesh_layer_1_tri_3[] = {
 	gsSP1Triangle(13, 11, 12, 0),
 	gsSP1Triangle(14, 13, 12, 0),
 	gsSP1Triangle(12, 15, 14, 0),
-	gsSPVertex(castle_inside_dl_mainroom_001_mesh_layer_1_vtx_3 + 62, 14, 0),
+	gsSPVertex(castle_inside_dl_mainroom_001_mesh_layer_1_vtx_3 + 62, 16, 0),
 	gsSP1Triangle(0, 1, 2, 0),
 	gsSP1Triangle(3, 2, 1, 0),
 	gsSP1Triangle(4, 2, 3, 0),
@@ -17280,15 +17291,22 @@ Gfx castle_inside_dl_mainroom_001_mesh_layer_1_tri_3[] = {
 	gsSP1Triangle(8, 10, 11, 0),
 	gsSP1Triangle(11, 10, 12, 0),
 	gsSP1Triangle(11, 12, 13, 0),
-	gsSPVertex(castle_inside_dl_mainroom_001_mesh_layer_1_vtx_3 + 76, 14, 0),
+	gsSP1Triangle(13, 12, 14, 0),
+	gsSP1Triangle(14, 12, 15, 0),
+	gsSPVertex(castle_inside_dl_mainroom_001_mesh_layer_1_vtx_3 + 78, 16, 0),
 	gsSP1Triangle(0, 1, 2, 0),
-	gsSP1Triangle(2, 3, 0, 0),
-	gsSP1Triangle(2, 4, 3, 0),
-	gsSP1Triangle(2, 5, 4, 0),
-	gsSP1Triangle(6, 7, 8, 0),
-	gsSP1Triangle(6, 8, 9, 0),
-	gsSP1Triangle(10, 11, 12, 0),
-	gsSP1Triangle(10, 12, 13, 0),
+	gsSP1Triangle(3, 0, 4, 0),
+	gsSP1Triangle(3, 4, 5, 0),
+	gsSP1Triangle(3, 5, 6, 0),
+	gsSP1Triangle(7, 8, 9, 0),
+	gsSP1Triangle(9, 10, 7, 0),
+	gsSP1Triangle(9, 11, 10, 0),
+	gsSP1Triangle(9, 12, 11, 0),
+	gsSP1Triangle(13, 14, 15, 0),
+	gsSPVertex(castle_inside_dl_mainroom_001_mesh_layer_1_vtx_3 + 94, 7, 0),
+	gsSP1Triangle(0, 1, 2, 0),
+	gsSP1Triangle(3, 4, 5, 0),
+	gsSP1Triangle(3, 5, 6, 0),
 	gsSPEndDisplayList(),
 };
 
@@ -20122,7 +20140,7 @@ Gfx mat_revert_castle_inside_dl_bricks[] = {
 };
 
 Gfx mat_castle_inside_dl_fireglow_layer6[] = {
-	gsSPClearGeometryMode(G_CULL_BACK | G_LIGHTING),
+	gsSPClearGeometryMode(G_LIGHTING | G_CULL_BACK),
 	gsDPPipeSync(),
 	gsDPSetCombineLERP(TEXEL0, 0, SHADE, 0, TEXEL0, 0, PRIMITIVE, 0, TEXEL0, 0, SHADE, 0, TEXEL0, 0, PRIMITIVE, 0),
 	gsDPSetAlphaDither(G_AD_NOISE),
@@ -20138,7 +20156,7 @@ Gfx mat_castle_inside_dl_fireglow_layer6[] = {
 };
 
 Gfx mat_revert_castle_inside_dl_fireglow_layer6[] = {
-	gsSPSetGeometryMode(G_CULL_BACK | G_LIGHTING),
+	gsSPSetGeometryMode(G_LIGHTING | G_CULL_BACK),
 	gsDPPipeSync(),
 	gsDPSetAlphaDither(G_AD_DISABLE),
 	gsDPSetRenderMode(G_RM_AA_ZB_XLU_DECAL, G_RM_AA_ZB_XLU_DECAL2),
@@ -20420,7 +20438,7 @@ Gfx mat_revert_castle_inside_dl_f3dlite_material_006[] = {
 };
 
 Gfx mat_castle_inside_dl_light[] = {
-	gsSPClearGeometryMode(G_CULL_BACK | G_LIGHTING),
+	gsSPClearGeometryMode(G_LIGHTING | G_CULL_BACK),
 	gsDPPipeSync(),
 	gsDPSetCombineLERP(TEXEL0, 0, SHADE, 0, TEXEL0, 0, PRIMITIVE, 0, TEXEL0, 0, SHADE, 0, TEXEL0, 0, PRIMITIVE, 0),
 	gsDPSetAlphaDither(G_AD_NOISE),
@@ -20435,7 +20453,7 @@ Gfx mat_castle_inside_dl_light[] = {
 };
 
 Gfx mat_revert_castle_inside_dl_light[] = {
-	gsSPSetGeometryMode(G_CULL_BACK | G_LIGHTING),
+	gsSPSetGeometryMode(G_LIGHTING | G_CULL_BACK),
 	gsDPPipeSync(),
 	gsDPSetAlphaDither(G_AD_DISABLE),
 	gsSPEndDisplayList(),
@@ -20486,7 +20504,7 @@ Gfx mat_revert_castle_inside_dl_fellcloudsbottom_layer1[] = {
 };
 
 Gfx mat_castle_inside_dl_bbhfence_layer4[] = {
-	gsSPClearGeometryMode(G_CULL_BACK | G_LIGHTING),
+	gsSPClearGeometryMode(G_LIGHTING | G_CULL_BACK),
 	gsDPPipeSync(),
 	gsDPSetCombineLERP(0, 0, 0, TEXEL0, 0, 0, 0, TEXEL0, 0, 0, 0, TEXEL0, 0, 0, 0, TEXEL0),
 	gsDPSetAlphaDither(G_AD_NOISE),
@@ -20501,7 +20519,7 @@ Gfx mat_castle_inside_dl_bbhfence_layer4[] = {
 };
 
 Gfx mat_revert_castle_inside_dl_bbhfence_layer4[] = {
-	gsSPSetGeometryMode(G_CULL_BACK | G_LIGHTING),
+	gsSPSetGeometryMode(G_LIGHTING | G_CULL_BACK),
 	gsDPPipeSync(),
 	gsDPSetAlphaDither(G_AD_DISABLE),
 	gsDPSetRenderMode(G_RM_AA_ZB_TEX_EDGE, G_RM_AA_ZB_TEX_EDGE2),
@@ -20662,7 +20680,7 @@ Gfx mat_revert_castle_inside_dl_fellpeachdecal_layer6[] = {
 };
 
 Gfx mat_castle_inside_dl_fellpeach_layer4[] = {
-	gsSPClearGeometryMode(G_CULL_BACK | G_LIGHTING),
+	gsSPClearGeometryMode(G_LIGHTING | G_CULL_BACK),
 	gsDPPipeSync(),
 	gsDPSetCombineLERP(TEXEL0, 0, SHADE, 0, TEXEL0, 0, PRIMITIVE, 0, TEXEL0, 0, SHADE, 0, TEXEL0, 0, PRIMITIVE, 0),
 	gsDPSetAlphaDither(G_AD_NOISE),
@@ -20678,7 +20696,7 @@ Gfx mat_castle_inside_dl_fellpeach_layer4[] = {
 };
 
 Gfx mat_revert_castle_inside_dl_fellpeach_layer4[] = {
-	gsSPSetGeometryMode(G_CULL_BACK | G_LIGHTING),
+	gsSPSetGeometryMode(G_LIGHTING | G_CULL_BACK),
 	gsDPPipeSync(),
 	gsDPSetAlphaDither(G_AD_DISABLE),
 	gsDPSetRenderMode(G_RM_AA_ZB_TEX_EDGE, G_RM_AA_ZB_TEX_EDGE2),

@@ -1,4 +1,3 @@
-
 void scroll_castle_grounds_dl__model_mesh_layer_5_vtx_0() {
 	int i = 0;
 	int count = 44;

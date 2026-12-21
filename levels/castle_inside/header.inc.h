@@ -133,7 +133,7 @@ extern Vtx castle_inside_dl_mainroom_001_mesh_layer_1_vtx_1[53];
 extern Gfx castle_inside_dl_mainroom_001_mesh_layer_1_tri_1[];
 extern Vtx castle_inside_dl_mainroom_001_mesh_layer_1_vtx_2[512];
 extern Gfx castle_inside_dl_mainroom_001_mesh_layer_1_tri_2[];
-extern Vtx castle_inside_dl_mainroom_001_mesh_layer_1_vtx_3[90];
+extern Vtx castle_inside_dl_mainroom_001_mesh_layer_1_vtx_3[101];
 extern Gfx castle_inside_dl_mainroom_001_mesh_layer_1_tri_3[];
 extern Vtx castle_inside_dl_mainroom_001_mesh_layer_1_vtx_4[30];
 extern Gfx castle_inside_dl_mainroom_001_mesh_layer_1_tri_4[];
