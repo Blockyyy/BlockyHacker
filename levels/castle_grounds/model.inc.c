@@ -9554,7 +9554,7 @@ Gfx mat_revert_castle_grounds_dl_f3dlite_material_010_layer1[] = {
 };
 
 Gfx mat_castle_grounds_dl_f3dlite_material_033_layer4[] = {
-	gsSPClearGeometryMode(G_LIGHTING | G_CULL_BACK),
+	gsSPClearGeometryMode(G_CULL_BACK | G_LIGHTING),
 	gsDPPipeSync(),
 	gsDPSetCombineLERP(TEXEL0, 0, SHADE, 0, TEXEL0, 0, PRIMITIVE, 0, TEXEL0, 0, SHADE, 0, TEXEL0, 0, PRIMITIVE, 0),
 	gsDPSetAlphaDither(G_AD_NOISE),
@@ -9570,7 +9570,7 @@ Gfx mat_castle_grounds_dl_f3dlite_material_033_layer4[] = {
 };
 
 Gfx mat_revert_castle_grounds_dl_f3dlite_material_033_layer4[] = {
-	gsSPSetGeometryMode(G_LIGHTING | G_CULL_BACK),
+	gsSPSetGeometryMode(G_CULL_BACK | G_LIGHTING),
 	gsDPPipeSync(),
 	gsDPSetAlphaDither(G_AD_DISABLE),
 	gsDPSetRenderMode(G_RM_AA_ZB_TEX_EDGE, G_RM_AA_ZB_TEX_EDGE2),
