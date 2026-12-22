@@ -2,6 +2,12 @@ extern const GeoLayout castle_grounds_area_1_geo[];
 extern const GeoLayout castle_grounds_area_1[];
 extern const Collision castle_grounds_area_1_collision[];
 extern const MacroObject castle_grounds_area_1_macro_objs[];
+#include "src/game/camera.h"
+
+extern struct CutsceneSplinePoint castle_grounds_area_1_spline_IntroFocus[];
+extern struct CutsceneSplinePoint castle_grounds_area_1_spline_IntroPosition[];
+extern struct CutsceneSplinePoint castle_grounds_area_1_spline_LakituFacing[];
+extern struct CutsceneSplinePoint castle_grounds_area_1_spline_LakituPosition[];
 extern u8 castle_grounds_dl_sa_platform_2_rgba16[];
 extern u8 castle_grounds_dl_dry_grass_new_rgba16[];
 extern u8 castle_grounds_dl_castle_grounds_textures_08000_rgba16_rgba16[];

@@ -10,6 +10,8 @@ const MacroObject castle_grounds_area_1_macro_objs[] = {
 	MACRO_OBJECT_WITH_BEH_PARAM(macro_fish_group, 0, 1970, 1731, -7906, 0x00000000),
 	MACRO_OBJECT_WITH_BEH_PARAM(macro_fish_group, 0, -1969, 1731, -8219, 0x00000000),
 	MACRO_OBJECT_WITH_BEH_PARAM(macro_fish_group, 0, -5161, 1344, -12117, 0x00000000),
+	MACRO_OBJECT_WITH_BEH_PARAM(macro_butterfly_triplet_2, 0, -6348, 482, 1387, 0x00000000),
+	MACRO_OBJECT_WITH_BEH_PARAM(macro_butterfly_triplet_2, 0, 6405, 2274, -8688, 0x00000000),
 	MACRO_OBJECT_WITH_BEH_PARAM(macro_cannon_open, -15, -5330, 1765, 4252, 0x40),
 	MACRO_OBJECT_WITH_BEH_PARAM(macro_hidden_1up_in_pole, 0, -4305, 2235, 4766, 0x00000000),
 	MACRO_OBJECT_WITH_BEH_PARAM(macro_hidden_1up_trigger, 0, 1, 2438, -7198, 0x00000000),

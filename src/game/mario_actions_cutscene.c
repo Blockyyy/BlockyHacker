@@ -1698,7 +1698,7 @@ static void intro_cutscene_peach_lakitu_scene(struct MarioState *m) {
         if (m->actionTimer++ == TIMER_SPAWN_PIPE) {
             sIntroWarpPipeObj =
                 spawn_object_abs_with_rot(gCurrentObject, 0, MODEL_CASTLE_GROUNDS_WARP_PIPE,
-                                          bhvStaticObject, -1328, 60, 4664, 0, 180, 0);
+                                          bhvStaticObject, INTRO_PIPE_X, INTRO_PIPE_Y - 200.0f, INTRO_PIPE_Z, 0, 180, 0);
             advance_cutscene_step(m);
         }
     }
@@ -1708,7 +1708,7 @@ static void intro_cutscene_peach_lakitu_scene(struct MarioState *m) {
 #define TIMER_RAISE_PIPE 38
 
 static void intro_cutscene_raise_pipe(struct MarioState *m) {
-    sIntroWarpPipeObj->oPosY = camera_approach_f32_symmetric(sIntroWarpPipeObj->oPosY, 260.0f, 10.0f);
+    sIntroWarpPipeObj->oPosY = camera_approach_f32_symmetric(sIntroWarpPipeObj->oPosY, INTRO_PIPE_Y, 10.0f);
 
     if (m->actionTimer == 0) {
         play_sound(SOUND_MENU_EXIT_PIPE, sIntroWarpPipeObj->header.gfx.cameraToObject);
@@ -1760,7 +1760,7 @@ static void intro_cutscene_lower_pipe(struct MarioState *m) {
     }
 
     sIntroWarpPipeObj->oPosY -= 5.0f;
-    if (sIntroWarpPipeObj->oPosY <= 50.0f) {
+    if (sIntroWarpPipeObj->oPosY <= INTRO_PIPE_Y - 210.0f) {
         obj_mark_for_deletion(sIntroWarpPipeObj);
         advance_cutscene_step(m);
     }

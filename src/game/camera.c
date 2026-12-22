@@ -28,6 +28,7 @@
 #include "config.h"
 #include "puppyprint.h"
 #include "profiling.h"
+#include "levels/castle_grounds/header.h"
 
 #define CBUTTON_MASK (U_CBUTTONS | D_CBUTTONS | L_CBUTTONS | R_CBUTTONS)
 
@@ -9073,31 +9074,9 @@ void cutscene_unlock_key_door(UNUSED struct Camera *c) {
  * Move the camera along `positionSpline` and point its focus at the corresponding point along
  * `focusSpline`. sCutsceneSplineSegmentProgress is updated after pos and focus are calculated.
  */
-s32 intro_peach_move_camera_start_to_pipe(struct Camera *c, struct CutsceneSplinePoint positionSpline[],
-                  struct CutsceneSplinePoint focusSpline[]) {
-    Vec3f offset;
-    s32 posReturn = 0;
-    s32 focusReturn = 0;
-
-    /**
-     * The position spline's speed parameters are all 0, so sCutsceneSplineSegmentProgress doesn't get
-     * updated. Otherwise position would move two frames ahead, and c->focus would always be one frame
-     * further along the spline than c->pos.
-     */
-    posReturn = move_point_along_spline(c->pos, positionSpline, &sCutsceneSplineSegment, &sCutsceneSplineSegmentProgress);
-    focusReturn = move_point_along_spline(c->focus, focusSpline, &sCutsceneSplineSegment, &sCutsceneSplineSegmentProgress);
-
-    // The two splines used by this function are reflected in the horizontal plane for some reason,
-    // so they are rotated every frame. Why do this, Nintendo?
-    rotate_in_xz(c->focus, c->focus, DEGREES(-180));
-    rotate_in_xz(c->pos, c->pos, DEGREES(-180));
-
-    vec3f_set(offset, -1328.f, 260.f, 4664.f);
-    vec3f_add(c->focus, offset);
-    vec3f_add(c->pos, offset);
-
-    posReturn += focusReturn; // Unused
-    return focusReturn;
+s32 intro_peach_move_camera_start_to_pipe(struct Camera *c, struct CutsceneSplinePoint positionSpline[], struct CutsceneSplinePoint focusSpline[]) {
+    move_point_along_spline(c->pos, positionSpline, &sCutsceneSplineSegment, &sCutsceneSplineSegmentProgress);
+    return move_point_along_spline(c->focus, focusSpline, &sCutsceneSplineSegment, &sCutsceneSplineSegmentProgress);
 }
 
 /**
@@ -9118,7 +9097,10 @@ void play_sound_peach_reading_letter(UNUSED struct Camera *c) {
  * sIntroStartToPipe splines.
  */
 void cutscene_intro_peach_start_to_pipe_spline(struct Camera *c) {
-    if (intro_peach_move_camera_start_to_pipe(c, sIntroStartToPipePosition, sIntroStartToPipeFocus) != 0) {
+    struct CutsceneSplinePoint *posSpline = segmented_to_virtual(castle_grounds_area_1_spline_IntroPosition);
+    struct CutsceneSplinePoint *focusSpline = segmented_to_virtual(castle_grounds_area_1_spline_IntroFocus);
+
+    if (intro_peach_move_camera_start_to_pipe(c, posSpline, focusSpline) != 0) {
         gCameraMovementFlags &= ~CAM_MOVE_C_UP_MODE;
         gCutsceneTimer = CUTSCENE_LOOP;
     }
@@ -9137,11 +9119,23 @@ void cutscene_intro_peach_dialog(struct Camera *c) {
     }
 }
 
+// Moves the vanilla pipe camera over to the custom pipe
+static void intro_vanilla_pipe_to_custom_pipe(Vec3f pos) {
+    pos[0] -= -1328.0f;
+    pos[1] -=   260.0f;
+    pos[2] -=  4664.0f;
+    rotate_in_xz(pos, pos, INTRO_PIPE_YAW_OFFSET);
+    pos[0] += INTRO_PIPE_X;
+    pos[1] += INTRO_PIPE_Y;
+    pos[2] += INTRO_PIPE_Z;
+}
+
 void cutscene_intro_peach_follow_pipe_spline(struct Camera *c) {
     move_point_along_spline(c->pos, sIntroPipeToDialogPosition, &sCutsceneSplineSegment, &sCutsceneSplineSegmentProgress);
     move_point_along_spline(c->focus, sIntroPipeToDialogFocus, &sCutsceneSplineSegment, &sCutsceneSplineSegmentProgress);
+    intro_vanilla_pipe_to_custom_pipe(c->pos);
+    intro_vanilla_pipe_to_custom_pipe(c->focus);
 }
-
 void cutscene_intro_peach_clear_cutscene_status(UNUSED struct Camera *c) {
     sMarioCamState->cameraEvent = CAM_EVENT_NONE;
 }
@@ -9191,7 +9185,7 @@ void cutscene_intro_peach_fly_to_pipe(struct Camera *c) {
     cutscene_event(cutscene_intro_peach_start_to_pipe_spline, c, 0, -1);
     cutscene_event(cutscene_intro_peach_clear_cutscene_status, c, 717, 717);
     clamp_pitch(c->pos, c->focus, 0x3B00, -0x3B00);
-    sCutsceneVars[1].point[1] = 400.f;
+    sCutsceneVars[1].point[1] = INTRO_PIPE_Y + 140.0f;
 }
 
 /**
