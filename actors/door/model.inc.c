@@ -6,22 +6,22 @@
 
 // 0x03009D10
 ALIGNED8 static const Texture door_seg3_texture_polished_wooden_door[] = {
-#include "actors/door/polished_wooden_door.rgba16.inc.c"
+#include "actors/door/fellpolished_wooden_door.rgba16.inc.c"
 };
 
 // 0x0300AD10
 ALIGNED8 static const Texture door_seg3_texture_polished_wooden_door_sides[] = {
-#include "actors/door/polished_wooden_door_overlay.rgba16.inc.c"
+#include "actors/door/fellpolished_wooden_door_overlay.rgba16.inc.c"
 };
 
 // 0x0300BD10
 ALIGNED8 static const Texture door_seg3_texture_rough_wooden_door[] = {
-#include "actors/door/rough_wooden_door.rgba16.inc.c"
+#include "actors/door/fellrough_wooden_door.rgba16.inc.c"
 };
 
 // 0x0300CD10
 ALIGNED8 static const Texture door_seg3_texture_rough_wooden_door_sides[] = {
-#include "actors/door/rough_wooden_door_overlay.rgba16.inc.c"
+#include "actors/door/fellrough_wooden_door_overlay.rgba16.inc.c"
 };
 
 // 0x0300D510
@@ -56,17 +56,17 @@ ALIGNED8 static const Texture door_seg3_texture_spooky_door_sides[] = {
 
 // 0x03011D10
 ALIGNED8 static const Texture door_seg3_texture_zero_star_door_sign[] = {
-#include "actors/door/zero_star_door_sign.rgba16.inc.c"
+#include "actors/door/fellzero_star_door_sign.rgba16.inc.c"
 };
 
 // 0x03012510
 ALIGNED8 static const Texture door_seg3_texture_one_star_door_sign[] = {
-#include "actors/door/one_star_door_sign.rgba16.inc.c"
+#include "actors/door/fellone.rgba16.inc.c"
 };
 
 // 0x03012D10
 ALIGNED8 static const Texture door_seg3_texture_three_star_door_sign[] = {
-#include "actors/door/three_star_door_sign.rgba16.inc.c"
+#include "actors/door/fellthree.rgba16.inc.c"
 };
 
 // 0x03013510
