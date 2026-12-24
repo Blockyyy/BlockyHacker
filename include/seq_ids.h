@@ -54,6 +54,7 @@ enum SeqId {
     SEQ_MENU_TITLE_SCREAM,            // 0x29
     SEQ_MENU_STAR_NEGLECT,            // 0x2A
     SEQ_EVENT_DESTROY_PUZZLE,         // 0x2B
+    SEQ_EVENT_CUTSCENE_FINTRO,        // 0x2C
     SEQ_COUNT
 };
 
